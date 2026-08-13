@@ -1,0 +1,21 @@
+{
+    "statistics": {
+        "ORG": 317,
+        "ADDRESS": 45,
+        "PERSON": 254,
+        "EMAIL": 68,
+        "PHONE": 24
+    },
+    "total_detections": 708,
+    "replacement_counts": {
+        "PERSON": 119,
+        "EMAIL": 40,
+        "PHONE": 13,
+        "ORG": 181,
+        "ADDRESS": 70,
+        "DOB": 0,
+        "IP_ADDRESS": 0,
+        "SSN": 0,
+        "CREDIT_CARD": 0
+    }
+}
